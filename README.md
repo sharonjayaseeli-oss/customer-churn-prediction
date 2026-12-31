@@ -15,7 +15,7 @@ A machine learning web application built with **Python**, **scikit-learn**, and 
 | Random Forest | 79.0% | 0.63 | 0.52 | 0.57 |
 
 ## Project Files
-- `Untitled0.ipynb` — Google Colab notebook containing data preprocessing, model training, evaluation, and model export
+- `customer_churn_analysis.ipynb` — Google Colab notebook containing data preprocessing, model training, evaluation, and model export
 - `app.py` — Interactive Streamlit web application
 - `churn_model.pkl` — Trained Logistic Regression model
 - `model_columns.pkl` — Ordered feature columns expected by the model
