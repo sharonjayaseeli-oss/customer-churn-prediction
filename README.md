@@ -23,8 +23,8 @@ A machine learning web application built with **Python**, **scikit-learn**, and 
 
 ## How to Run Locally
 1. Install dependencies:
-'''bash
-pip install -r requirements.txt
+   ```bash
+   pip install -r requirements.txt
 ```
 2. Launch the app:
 ```bash
