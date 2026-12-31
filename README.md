@@ -24,4 +24,10 @@ A machine learning web application built with **Python**, **scikit-learn**, and 
 ## How to Run Locally
 1. Install dependencies:
    ```bash
-   pip install -r requirements.txt
+pip install -r requirements.txt
+```
+2. Launch the app:
+```bash
+python -m streamlit run app.py
+```
+3. Open `http://localhost:8501` in your browser, enter customer details (`Tenure`, `Monthly Charges`, `Total Charges`, and `Contract Type`), and click **Predict Churn**.
